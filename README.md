@@ -1,6 +1,6 @@
 <div align="center">
 
-# Adam Zerrouk
+# Hey, I'm Mada 
 
 `madaagain` &nbsp;·&nbsp; engineer &nbsp;·&nbsp; founder of Lamda &nbsp;·&nbsp; Paris
 
