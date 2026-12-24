@@ -14,12 +14,13 @@
 An AI recruiter that sources candidates, reaches out to them and books the interviews for you. San Francisco startup incubated at Founders Inc.
 
 **Founder of Lamda**
-We build the tools we want to use ourselves. Two things on the table right now:
+We build the tools we want to use ourselves. Three things on the table right now:
 
 | | |
 |:--|:--|
 | **[Bucket](https://bckt.dev/)** <br> `in production` | A data platform for mid size companies that want to be data driven. It brings their data to AI so they get the most out of it and work more effectively. |
 | **[Val-Eight](https://val-eight.com/)** <br> `building` | An open source alternative to Grokbot, built for dev teams, with AI agents that handle the setup. |
+| **[MCK](https://github.com/madaagain/mck)** <br> `work in progress` | My coding kit for AI agents, built to get the most out of them on performance, security and code quality. |
 
 &nbsp;
 
@@ -42,13 +43,5 @@ Mostly systems and network, from low level to the cloud, with a soft spot for se
 ### Reach me
 
 [LinkedIn](https://www.linkedin.com/in/adam-zerrouk-636a94224)
-
-<sub>Also available if your printer stopped working.</sub>
-
-&nbsp;
-
-### Reach me
-
-[X @MadaErz](https://x.com/MadaErz) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) &nbsp;·&nbsp; [Email](mailto:YOUR@EMAIL)
 
 <sub>Also available if your printer stopped working.</sub>
