@@ -18,8 +18,8 @@ We build the tools we want to use ourselves. Two things on the table right now:
 
 | | |
 |:--|:--|
-| **[Bucket](https://bckt.dev/)** <br> `in production` | The data layer between your company tools and any AI. Bucket plugs into Slack, Notion, Drive and the rest, indexes what they hold and serves it over MCP to Claude, ChatGPT or your own agents with sources and permissions kept. |
-| **[Val-Eight](https://val-eight.com/)** <br> `building` | A personal assistant with its own machine in the cloud that takes care of everything around your work. |
+| **[Bucket](https://bckt.dev/)** <br> `in production` | A data platform for mid size companies that want to be data driven. It brings their data to AI so they get the most out of it and work more effectively. |
+| **[Val-Eight](https://val-eight.com/)** <br> `building` | An open source alternative to Grokbot, built for dev teams, with AI agents that handle the setup. |
 
 &nbsp;
 
@@ -36,6 +36,14 @@ Mostly systems and network, from low level to the cloud, with a soft spot for se
 ![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=2496ED)
 ![Ansible](https://img.shields.io/badge/Ansible-000?style=flat-square&logo=ansible&logoColor=EE0000)
 ![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=F05032)
+
+&nbsp;
+
+### Reach me
+
+[LinkedIn](https://www.linkedin.com/in/adam-zerrouk-636a94224)
+
+<sub>Also available if your printer stopped working.</sub>
 
 &nbsp;
 
