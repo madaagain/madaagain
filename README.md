@@ -19,7 +19,7 @@ We build the tools we want to use ourselves. Three things on the table right now
 | | |
 |:--|:--|
 | **[Bucket](https://bckt.dev/)** <br> `live` | A data platform for mid size companies that want to be data driven. It brings their data to AI so they get the most out of it and work more effectively. |
-| **[MCK](https://github.com/madaagain/mck)** <br> `building` | My coding kit for AI agents, built to get the most out of them on performance, security and code quality. |
+| **[MCK](https://github.com/madaagain/mck)** <br> `live` | My coding kit for AI agents, built to get the most out of them on performance, security and code quality. |
 
 &nbsp;
 
