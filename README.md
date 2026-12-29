@@ -6,7 +6,7 @@ Lead engineer at [PSview](https://psview.ai/us), founder of Lamda.
 **Building**
 
 - [BCKT](https://bckt.dev/) `live` data platform that plugs company data into AI
-- MCK `live` coding kit for AI agents: performance, security, code quality
+- Skippy `live` coding kit for AI agents: performance, security, code quality
 - [Mikoshi](https://github.com/madaagain/mikoshi) `building` lets the coding agents of a team ask each other questions, open source
 
 **Stack**
